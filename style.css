@@ -1,0 +1,10 @@
+.nav-links {
+
+    list-style-type: none;
+    margin: 10px;
+    padding: 10px;
+    background-color: #6d6c6c;
+    display: flex;
+    justify-content: space-between;
+
+}
